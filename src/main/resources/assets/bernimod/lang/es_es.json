@@ -1,0 +1,17 @@
+{
+ "item.bernimod.huevo_sorpresa": "Huevo Sorpresa",
+ "entity.bernimod.berni": "BERNI",
+ "entity.bernimod.sofideb": "SOFIDEB",
+ "entity.bernimod.huevo_lanzado": "Huevo Sorpresa",
+ "entity.bernimod.aliada": "Jesús",
+ "death.attack.bernimod.berni": "%1$s fue atrapado por %2$s",
+ "death.attack.bernimod.berni.player": "%1$s fue atrapado por %2$s",
+ "item.bernimod.hoja_clase": "Hoja del libro de clases",
+ "entity.bernimod.incognita": "???",
+ "entity.bernimod.claudia_fernanda": "Claudia y Fernanda",
+ "entity.bernimod.alejandra": "Alejandra",
+ "entity.bernimod.luis_dinamarca": "Luis Dinamarca",
+ "entity.bernimod.hoja_voladora": "Hoja del libro de clases",
+ "entity.bernimod.palabra": "Palabra",
+ "entity.bernimod.yuki": "Yuki"
+}
